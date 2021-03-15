@@ -3,6 +3,15 @@ Welcome to the Auto-PyTorch wiki!
 
 You can also check [General guideline](https://github.com/elsewhencode/project-guidelines).
 
+## 1-0. Register upstream
+When cloning a new project from not your repository,
+you need to define the reference name for the remote repository.
+Conventionally, we name it `upstream`.
+
+```
+git remote add upstream git@github.com:automl/Auto-PyTorch.git
+```
+
 ## 1-1. Edit files
 Choose appropriate files for the branch and edit them.
 Do not make changes longer and avoid increasing 
