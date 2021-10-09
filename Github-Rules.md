@@ -178,8 +178,8 @@ $ git push --delete origin <deleted branch name>
 
 # 2. Github conventions
 ## 2-1. Branching rules
-First, the main branches for each repository should have `main` and `stable` branches.
-`main` branch is a working branch and `stable` branch is a branch that provides stable functionalities as intended.
+First, the main branches for each repository should have `master` and `development` branches.
+`master` branch is a branch that provides stable functionalities as intended and `development` branch is a working branch.
 
 The branch name should look like the following:
 ```
@@ -194,10 +194,10 @@ There are four rules for naming.
 
 |work type|description|
 |-|-|
-|hotfix|branch from `stable` and urgent work|
-|feat|branch from `main` and work on new feature|
-|fix|branch from `main` and fix some issues|
-|refactor|branch from `main` and work on refactoring|
+|hotfix|branch from `master` and urgent work|
+|feat|branch from `development` and work on new feature|
+|fix|branch from `development` and fix some issues|
+|refactor|branch from `development` and work on refactoring|
 
 [References]
 1. [Github branching standards and conventions](https://gist.github.com/digitaljhelms/4287848)
